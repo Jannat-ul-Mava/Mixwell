@@ -149,25 +149,19 @@ cd backend && python -m pytest   # uploads, rate limit, key handling, AI failure
 ## Deploy
 
 Mixwell deploys as **one web service**: the Dockerfile builds the frontend and the backend serves it.
-The step-by-step guide for Render (free, no card) is in the section below; Fly.io and Google Cloud Run work with the same Dockerfile.
 
 ### Render (free)
+We'll do this in order:
+1. Push your latest project to GitHub
+2. Create your Blitz.cloud account
+3. Connect your GitHub repository. Select your Mixwell repository.
+4. Configure Docker deployment
+5. Configure environment variables
+6. Deploy and test
 
-1. Push the repo to GitHub.
-2. On <https://render.com>: **New → Web Service → connect your GitHub repo**.
-3. Choose **Language: Docker** (it finds the `Dockerfile` automatically) and the **Free** instance type.
-4. Add environment variables: `GEMINI_API_KEY` (optional), `GEMINI_MODEL`.
-5. Deploy. Render gives you a public `https://….onrender.com` address.
-
-Free services **sleep after 15 minutes without visitors** and take about a minute to wake on the next request, so the
+Free services **sleep after 30 minutes without visitors** and take about a minute to wake on the next request, so the
 first visit after a quiet spell is slow. For an always-on app use a small paid instance, or Fly.io / Cloud Run with a card on file.
-
-**Never put your key in the repository** — set it only as an environment variable on the host.
 
 ## Changelog
 
 Every change, with the problem it solved and why, is in [CHANGELOG.md](CHANGELOG.md).
-
-## License
-
-Add a `LICENSE` file (for example MIT) and name it here.
