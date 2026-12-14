@@ -9,7 +9,7 @@ Everything except the two optional AI features runs in your browser.
 <!-- Add 2–3 screenshots here, e.g.:
 ![Recipe screen](docs/screenshot-recipe.png)
 -->
-
+App link: https://mixwell.prod.page/
 ## Features
 
 - **Mix from your own paints** — add tubes by hand, pick from swatches, use the eyedropper, or let the AI read them from a photo.
